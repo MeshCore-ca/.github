@@ -10,7 +10,6 @@ MeshCore is an open-source mesh networking firmware for LoRa devices. This organ
 |---------|------|-------------|
 | **Wiki** | [meshcore.ca](https://meshcore.ca) | The central knowledge base — hardware guides, firmware docs, configuration references, and community-contributed how-tos |
 | **Live** | [live.meshcore.ca](https://live.meshcore.ca) | CoreScope and Analyzer — real-time mesh network monitoring, node mapping, and signal analysis tools |
-| **Build Docs** | *coming soon* | Step-by-step build guides for popular node hardware, enclosures, antennas, and solar setups |
 
 ## Why This Exists
 
