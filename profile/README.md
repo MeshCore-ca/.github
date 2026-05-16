@@ -1,8 +1,8 @@
 # MeshCore.ca
 
-A community-driven effort to centralize Canadian MeshCore knowledge — hardware builds, firmware guides, network tools, and everything in between. Whether you're setting up your first node or mapping mesh coverage across your region, this is the place to find and share what works.
+A community-driven effort to centralize Canadian MeshCore knowledge — hardware guides, network tools, and everything in between. Whether you're setting up your first node or mapping mesh coverage across your region, this is the place to find and share what works.
 
-MeshCore is an open-source mesh networking firmware for LoRa devices. This organization exists to document, build on, and support the growing Canadian mesh community.
+MeshCore is an open-source mesh networking firmware for LoRa devices. This organization exists to document, support, and grow the Canadian mesh community.
 
 ## Projects
 
